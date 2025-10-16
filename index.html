@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Semantic HTML5 Demo with Audio/Video</title>
+<link rel="stylesheet" href="style.css" />
+<style>
+body {
+font-family: Arial, sans-serif;
+margin: 0;
+padding: 20px;
+background-color: lightgray; /* 6 PM - 6 AM */
+}
+header,
+main,
+section,
+article,
+aside,
+footer {
+border: 1px solid #333;
+padding: 15px;
+margin-bottom: 10px;
+}
+header {
+background-color: lightblue;
+} /* 6 AM - 12 PM */
+main {
+background-color: white;
+}
+section {
+background-color: lightyellow;
+} /* 12 PM - 6 PM */
+article {
+background-color: #f0f0f0;
+}
+aside {
+background-color: #e0e0e0;
+float: right;
+width: 20%;
+}
+footer {
+background-color: #d0d0d0;
+clear: both;
+}
+.highlight {
+color: green;
+}
+details {
+margin: 10px 0;
+} 
+dialog {
+position: relative;
+border: 2px solid #666;
+padding: 10px;
+}
+code,
+kbd,
+samp,
+var {
+background-color: #fff;
+padding: 2px 5px;
+}
+audio,
+video {
+width: 100%;
+max-width: 400px;
+margin: 10px 0;
+}
+</style>
+</head>
+<body>
+<!-- Header: Top section with navigation -->
+<header>
+<h1>My Website</h1>
+<nav><a href="#home">Home</a> | <a href="#about">About</a></nav>
+</header>
+
+<!-- Main content area (only one per page) -->
+<main>
+<h2>Welcome to the Demo</h2>
+
+<!-- Section: Grouped related content -->
+<section>
+<h3>Our Services</h3>
+<p>We offer web development and design.</p>
+</section>
+
+<!-- Article: Independent content -->
+<article>
+<h3>Blog Post Title</h3>
+<p>This is an independent article that could stand alone.</p>
+</article>
+
+<!-- Aside: Side content -->
+<aside>
+<h4>Related Links</h4>
+<ul>
+<li><a href="#">HTML Basics</a></li>
+<li><a href="#">CSS Guide</a></li>
+</ul>
+</aside>
+
+<!-- Figure with caption -->
+<figure>
+<div style="background-color: lightgray; height: 100px; width: 100px">
+[Image Placeholder]
+</div>
+<figcaption>A placeholder representing a playful cat.</figcaption>
+</figure>
+
+<!-- Highlighted text -->
+<p>Don’t forget to <mark>submit your assignment</mark> by Friday.</p>
+
+<!-- Time representation -->
+<p>Event Date: <time datetime="2025-09-05">September 5, 2025</time></p>
+
+<!-- Contact information -->
+<address>
+Written by John Doe<br />
+Email: <a href="mailto:john@example.com">john@example.com</a>
+</address>
+
+<!-- Collapsible content -->
+<details>
+<summary>Read more</summary>
+<p>This text is hidden until you expand it.</p>
+</details>
+
+<!-- Dialog box -->
+<dialog open>
+<p>This is a dialog box.</p>
+</dialog>
+
+<!-- Abbreviation -->
+<p>
+The <abbr title="World Health Organization">WHO</abbr> was founded in
+1948.
+</p>
+
+<!-- Citation -->
+<p>My favorite novel is <cite>1984</cite> by George Orwell.</p>
+
+<!-- Inline code -->
+<p>Use the <code>&lt;h1&gt;</code> tag for main headings.</p>
+
+<!-- Keyboard input -->
+<p>Press <kbd>Ctrl</kbd> + <kbd>C</kbd> to copy text.</p>
+
+<!-- Sample output -->
+<p>Computer says: <samp>File not found</samp></p>
+
+<!-- Variable in math -->
+<p>The formula is: <var>a</var> + <var>b</var> = <var>c</var></p>
+
+<!-- Bi-Directional Isolation -->
+<p>User <bdi>مرحبا</bdi> logged in.</p>
+
+<!-- Bi-Directional Override -->
+<p><bdo dir="rtl">This text will display right-to-left.</bdo></p>
+
+<!-- Audio: Embedded sound -->
+<audio controls>
+<source src="audio-placeholder.mp3" type="audio/mpeg" />
+<p>
+Your browser does not support the audio element. [Placeholder audio]
+</p>
+</audio>
+
+<!-- Video: Embedded video -->
+<video controls>
+<source src="https://www.facebook.com/reel/" type="video/mp4" />
+<p>
+Your browser does not support the video element. [Placeholder video]
+</p>
+</video>
+</main>
+
+<!-- Footer: Bottom section -->
+<footer>
+<p>&copy; 2025 My Website</p>
+</footer>
+</body>
+</html>
